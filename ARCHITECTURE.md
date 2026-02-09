@@ -120,15 +120,15 @@ Policy: DELETE
 
 ### Tabela: todos
 
-| Campo       | Tipo      | Descrição                    |
-|-------------|-----------|------------------------------|
-| id          | UUID      | Identificador único          |
-| user_id     | UUID      | Referência ao usuário        |
-| title       | TEXT      | Título da tarefa             |
-| description | TEXT      | Descrição (opcional)         |
-| due_date    | TIMESTAMP | Data de vencimento (opcional)|
-| done        | BOOLEAN   | Status de conclusão          |
-| created_at  | TIMESTAMP | Data de criação              |
+| Campo       | Tipo      | Descrição                     |
+| ----------- | --------- | ----------------------------- |
+| id          | UUID      | Identificador único           |
+| user_id     | UUID      | Referência ao usuário         |
+| title       | TEXT      | Título da tarefa              |
+| description | TEXT      | Descrição (opcional)          |
+| due_date    | TIMESTAMP | Data de vencimento (opcional) |
+| done        | BOOLEAN   | Status de conclusão           |
+| created_at  | TIMESTAMP | Data de criação               |
 
 ### Índices
 
@@ -198,6 +198,7 @@ GET /api/todos → mock do Supabase
 ---
 
 **Esta arquitetura garante:**
+
 - ✅ Escalabilidade
 - ✅ Manutenibilidade
 - ✅ Segurança

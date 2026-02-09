@@ -3,34 +3,44 @@
 ## 🎨 Interface do Usuário
 
 ### Página de Login
+
 ![Login Page](docs/screenshots/login.png)
+
 - Design limpo e profissional
 - Validação de formulário
 - Link para criar conta
 - Feedback de erros
 
 ### Página de Registro
+
 ![Signup Page](docs/screenshots/signup.png)
+
 - Confirmação de senha
 - Validação em tempo real
 - Redirecionamento automático após sucesso
 
 ### Dashboard
+
 ![Dashboard](docs/screenshots/dashboard.png)
+
 - Layout em 2 colunas (formulário + lista)
 - Header com informações do usuário
 - Botão de logout
 - Design responsivo
 
 ### Formulário de Nova Tarefa
+
 ![Todo Form](docs/screenshots/form.png)
+
 - Campo de título (obrigatório)
 - Descrição opcional
 - Seletor de data/hora
 - Indicação de lembrete por e-mail
 
 ### Lista de Tarefas
+
 ![Todo List](docs/screenshots/list.png)
+
 - Separação visual: Pendentes vs Concluídas
 - Checkbox para marcar como concluída
 - Indicação de tarefas atrasadas (vermelho)
@@ -38,7 +48,9 @@
 - Botão de exclusão
 
 ### Tarefa Individual
+
 ![Todo Item](docs/screenshots/item.png)
+
 - Título com destaque
 - Descrição expandida
 - Data de vencimento formatada
@@ -48,6 +60,7 @@
 ## 📱 Responsividade
 
 ### Mobile
+
 ```
 ┌─────────────┐
 │   Header    │
@@ -64,6 +77,7 @@
 ```
 
 ### Desktop
+
 ```
 ┌────────────────────────────────────┐
 │            Header                  │
@@ -82,6 +96,7 @@
 ## 🌈 Temas de Cores
 
 ### Paleta Principal
+
 - **Primary:** Indigo (#4F46E5)
 - **Secondary:** Gray (#6B7280)
 - **Success:** Green (#10B981)
@@ -89,6 +104,7 @@
 - **Warning:** Yellow (#F59E0B)
 
 ### Estados
+
 - **Hover:** Indigo mais escuro
 - **Active:** Indigo com opacity
 - **Disabled:** Gray claro

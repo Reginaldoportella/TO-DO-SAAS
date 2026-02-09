@@ -27,13 +27,44 @@ Uma aplicação completa de gerenciamento de tarefas com autenticação, lembret
 
 ## 📋 Funcionalidades
 
+### 🎯 Core
+
 - ✅ Autenticação completa (login/registro)
 - ✅ CRUD de tarefas
 - ✅ Marcar tarefas como concluídas
 - ✅ Data de vencimento com indicação de tarefas atrasadas
-- ✅ Integração com n8n para lembretes automáticos por e-mail
-- ✅ Interface responsiva e moderna
-- ✅ Proteção de rotas privadas
+
+### 🔍 Organização
+
+- ✅ **Filtros inteligentes**: Todas, Pendentes, Concluídas, Atrasadas
+- ✅ **Busca em tempo real** por título e descrição
+- ✅ Separação visual de tarefas pendentes e concluídas
+
+### 🎨 Interface
+
+- ✅ **Dark Mode** com persistência (localStorage)
+- ✅ Design responsivo e moderno
+- ✅ Feedback visual para todas as ações
+
+### 📊 Insights
+
+- ✅ **Dashboard de Estatísticas** com 4 cards
+- ✅ Barra de progresso visual
+- ✅ Insights inteligentes personalizados
+- ✅ Contadores em tempo real
+
+### 👤 Perfil
+
+- ✅ **Página de perfil** completa
+- ✅ Alterar senha com validação
+- ✅ Opção de deletar conta
+
+### 🤖 Automações
+
+- ✅ Integração com Make.com (webhooks)
+- ✅ Lembretes por e-mail com timestamps
+- ✅ Endpoint de resumo diário (`/api/todos/summary`)
+- ✅ Suporte para Google Calendar, Telegram, WhatsApp
 
 ## 🛠️ Configuração do Projeto
 
@@ -107,11 +138,13 @@ N8N_WEBHOOK_URL=https://seu-n8n.app/webhook/todo-reminder
 **A integração com webhooks é totalmente opcional.** O projeto funciona perfeitamente sem ela!
 
 Se quiser adicionar lembretes por e-mail, você pode usar:
+
 - **Make.com** (1.000 operações/mês grátis) - https://make.com
 - **Zapier** (100 tarefas/mês grátis) - https://zapier.com
 - **n8n self-hosted** (grátis ilimitado) - https://n8n.io
 
 Configure um webhook que receba POST com:
+
 ```json
 {
   "email": "usuario@exemplo.com",
@@ -123,6 +156,7 @@ Configure um webhook que receba POST com:
 ```
 
 Adicione a URL do webhook em `.env.local`:
+
 ```env
 N8N_WEBHOOK_URL=https://sua-url-webhook.com
 ```
@@ -217,43 +251,57 @@ vercel --prod
 4. **Definir lembrete:** Adicione uma data de vencimento
 5. **Gerenciar:** Marque como concluída ou exclua
 
+## 🤖 Automações Avançadas
+
+Este projeto suporta automações poderosas via Make.com! Veja o guia completo: **[MAKE_AUTOMATION.md](MAKE_AUTOMATION.md)**
+
+Automações disponíveis:
+
+- 🕐 **Lembrete 1 hora antes** do prazo
+- 📧 **Resumo diário** por email (8h da manhã)
+- 📅 **Integração com Google Calendar** (adiciona tarefas automaticamente)
+- 📱 **Notificações no Telegram/WhatsApp** em tempo real
+
+Endpoint de resumo: `GET /api/todos/summary?email={seu-email}`
+
 ## 🐛 Troubleshooting
 
 ### Erro de autenticação
+
 - Verifique se as variáveis do Supabase estão corretas
 - Confirme que o projeto Supabase está ativo
 
 ### Tarefas não aparecem
+
 - Verifique se o RLS está configurado corretamente
 - Confira as políticas de segurança no Supabase
 
 ### Webhook n8n não funciona
+
 - Teste o endpoint manualmente com curl/Postman
 - Verifique os logs do n8n
 - O webhook é opcional, a aplicação funciona sem ele
 
 ## 📚 Próximas Melhorias
 
-- [ ] Dark mode
-- [ ] Filtros e busca
-- [ ] Categorias/tags
-- [ ] Ordenação personalizada
+- [ ] Modo Kanban (arrastar e soltar)
+- [ ] Categorias/tags coloridas
+- [ ] Tarefas recorrentes
 - [ ] Compartilhamento de tarefas
 - [ ] Notificações push
 - [ ] Histórico de atividades
+- [ ] Exportar para PDF/CSV
 
 ## 🎯 Roadmap
 
-- [ ] Dark mode toggle
-- [ ] Filtros avançados (por data, status)
-- [ ] Busca de tarefas
-- [ ] Categorias e tags
-- [ ] Drag and drop para reordenar
-- [ ] Compartilhamento de tarefas
-- [ ] Notificações push
+- [ ] Visualização em calendário
+- [ ] Subtarefas (tarefas aninhadas)
+- [ ] Prioridades (baixa, média, alta)
+- [ ] Anexos de arquivos
+- [ ] Comentários em tarefas
+- [ ] Gamificação (pontos, streaks, badges)
 - [ ] App mobile (React Native)
-- [ ] Dashboard com estatísticas
-- [ ] Export para PDF/CSV
+- [ ] Modo offline (PWA)
 
 ## 📄 Licença
 

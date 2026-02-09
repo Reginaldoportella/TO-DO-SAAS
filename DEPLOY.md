@@ -131,14 +131,17 @@ Após deploy, monitore:
 ## 🐛 Troubleshooting
 
 ### Erro: "Build failed"
+
 - Verifique se todas as dependências estão no `package.json`
 - Confira se não há erros de TypeScript
 
 ### Erro: "Cannot connect to Supabase"
+
 - Confirme que as variáveis de ambiente estão corretas
 - Verifique se o Supabase está online
 
 ### Página em branco
+
 - Verifique console do browser (F12)
 - Confirme que o build foi bem-sucedido
 - Teste localmente primeiro

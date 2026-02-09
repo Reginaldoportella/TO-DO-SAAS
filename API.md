@@ -13,12 +13,14 @@ O token JWT é enviado automaticamente nos headers através do cliente Supabase.
 Lista todas as tarefas do usuário autenticado.
 
 **Request:**
+
 ```http
 GET /api/todos
 Authorization: Bearer {token}
 ```
 
 **Response 200:**
+
 ```json
 [
   {
@@ -34,6 +36,7 @@ Authorization: Bearer {token}
 ```
 
 **Response 401:**
+
 ```json
 {
   "error": "Não autenticado"
@@ -47,6 +50,7 @@ Authorization: Bearer {token}
 Cria uma nova tarefa.
 
 **Request:**
+
 ```http
 POST /api/todos
 Authorization: Bearer {token}
@@ -60,11 +64,13 @@ Content-Type: application/json
 ```
 
 **Body Parameters:**
+
 - `title` (string, obrigatório): Título da tarefa
 - `description` (string, opcional): Descrição detalhada
 - `due_date` (string ISO 8601, opcional): Data de vencimento
 
 **Response 201:**
+
 ```json
 {
   "id": "uuid",
@@ -78,6 +84,7 @@ Content-Type: application/json
 ```
 
 **Response 400:**
+
 ```json
 {
   "error": "Título é obrigatório"
@@ -85,6 +92,7 @@ Content-Type: application/json
 ```
 
 **Response 401:**
+
 ```json
 {
   "error": "Não autenticado"
@@ -92,6 +100,7 @@ Content-Type: application/json
 ```
 
 **Side Effects:**
+
 - Se `due_date` estiver presente, dispara webhook para serviço de lembretes
 
 ---
@@ -101,6 +110,7 @@ Content-Type: application/json
 Atualiza uma tarefa existente.
 
 **Request:**
+
 ```http
 PATCH /api/todos/uuid-da-tarefa
 Authorization: Bearer {token}
@@ -112,12 +122,14 @@ Content-Type: application/json
 ```
 
 **Body Parameters (todos opcionais):**
+
 - `title` (string): Novo título
 - `description` (string): Nova descrição
 - `due_date` (string ISO 8601): Nova data de vencimento
 - `done` (boolean): Status de conclusão
 
 **Response 200:**
+
 ```json
 {
   "id": "uuid",
@@ -131,6 +143,7 @@ Content-Type: application/json
 ```
 
 **Response 404:**
+
 ```json
 {
   "error": "Tarefa não encontrada"
@@ -138,6 +151,7 @@ Content-Type: application/json
 ```
 
 **Response 401:**
+
 ```json
 {
   "error": "Não autenticado"
@@ -151,12 +165,14 @@ Content-Type: application/json
 Exclui uma tarefa.
 
 **Request:**
+
 ```http
 DELETE /api/todos/uuid-da-tarefa
 Authorization: Bearer {token}
 ```
 
 **Response 200:**
+
 ```json
 {
   "message": "Tarefa excluída com sucesso"
@@ -164,6 +180,7 @@ Authorization: Bearer {token}
 ```
 
 **Response 404:**
+
 ```json
 {
   "error": "Tarefa não encontrada"
@@ -171,6 +188,7 @@ Authorization: Bearer {token}
 ```
 
 **Response 401:**
+
 ```json
 {
   "error": "Não autenticado"
@@ -186,6 +204,7 @@ Quando uma tarefa com `due_date` é criada, o sistema faz uma chamada POST para 
 **Endpoint:** Configurado em `N8N_WEBHOOK_URL`
 
 **Request:**
+
 ```http
 POST https://seu-webhook.com/endpoint
 Content-Type: application/json
@@ -200,6 +219,7 @@ Content-Type: application/json
 ```
 
 **Campos:**
+
 - `email`: E-mail do usuário para enviar lembrete
 - `title`: Título da tarefa
 - `description`: Descrição da tarefa
@@ -210,14 +230,14 @@ Content-Type: application/json
 
 ## 🔍 Códigos de Status
 
-| Código | Descrição |
-|--------|-----------|
-| 200 | Sucesso |
-| 201 | Criado com sucesso |
-| 400 | Requisição inválida |
-| 401 | Não autenticado |
-| 404 | Recurso não encontrado |
-| 500 | Erro interno do servidor |
+| Código | Descrição                |
+| ------ | ------------------------ |
+| 200    | Sucesso                  |
+| 201    | Criado com sucesso       |
+| 400    | Requisição inválida      |
+| 401    | Não autenticado          |
+| 404    | Recurso não encontrado   |
+| 500    | Erro interno do servidor |
 
 ---
 
@@ -227,15 +247,15 @@ Content-Type: application/json
 
 ```javascript
 // Criar tarefa
-const response = await fetch('/api/todos', {
-  method: 'POST',
+const response = await fetch("/api/todos", {
+  method: "POST",
   headers: {
-    'Content-Type': 'application/json',
+    "Content-Type": "application/json",
   },
   body: JSON.stringify({
-    title: 'Minha tarefa',
-    description: 'Descrição aqui',
-    due_date: '2026-02-15T10:00:00Z',
+    title: "Minha tarefa",
+    description: "Descrição aqui",
+    due_date: "2026-02-15T10:00:00Z",
   }),
 });
 

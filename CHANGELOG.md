@@ -5,6 +5,7 @@ Todas as mudanças notáveis do projeto serão documentadas aqui.
 ## [1.0.0] - 2026-02-05
 
 ### ✨ Adicionado
+
 - Autenticação completa com Supabase (login/registro)
 - CRUD de tarefas (criar, listar, editar, excluir)
 - Marcar tarefas como concluídas
@@ -18,12 +19,14 @@ Todas as mudanças notáveis do projeto serão documentadas aqui.
 - Suporte para lembretes por e-mail
 
 ### 🔒 Segurança
+
 - Implementação de RLS no Supabase
 - Validação de usuário em todas as rotas de API
 - Proteção de variáveis de ambiente
 - Políticas de segurança por usuário no banco de dados
 
 ### 📝 Documentação
+
 - README completo com instruções de setup
 - Script SQL para criação do banco de dados
 - Exemplo de arquivo .env.local

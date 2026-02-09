@@ -5,6 +5,7 @@ Obrigado por considerar contribuir com o To-Do List SaaS! 🎉
 ## 🐛 Reportar Bugs
 
 Abra uma issue descrevendo:
+
 - O que aconteceu
 - O que você esperava
 - Passos para reproduzir
@@ -13,6 +14,7 @@ Abra uma issue descrevendo:
 ## ✨ Sugerir Funcionalidades
 
 Abra uma issue com a tag `enhancement` e descreva:
+
 - O problema que a funcionalidade resolve
 - Como você imagina que funcionaria
 - Exemplos de uso
@@ -43,6 +45,7 @@ Abra uma issue com a tag `enhancement` e descreva:
 ## 🧪 Testes
 
 Antes de enviar um PR:
+
 1. Teste localmente com `npm run dev`
 2. Verifique se não há erros de TypeScript
 3. Teste todas as funcionalidades afetadas
